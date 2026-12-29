@@ -131,7 +131,7 @@ function homography(from, to) {
     e.preventDefault();
     const date = day.value && new Date(day.value + 'T12:00').toLocaleDateString(form.lang === 'ar' ? 'ar-MA' : 'fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
     const body = form.dataset.body.replace('{kit}', $('.choose').dataset.answered ? $('.plan').textContent : form.dataset.any).replace('{mode}', form.elements.mode.value).replace('{day}', date || form.dataset.any).replace('{slot}', form.elements.slot.value);
-    const link = `${form.getAttribute('action')}?subject=${encodeURIComponent(form.dataset.subject)}&body=${encodeURIComponent(body.replace(/\n/g, '\r\n'))}`;
+    const link = `mailto:${form.dataset.mail}?subject=${encodeURIComponent(form.dataset.subject)}&body=${encodeURIComponent(body.replace(/\n/g, '\r\n'))}`;
     if (form.dispatchEvent(new CustomEvent('request', { detail: link, cancelable: true }))) location.href = link;
   });
 }
