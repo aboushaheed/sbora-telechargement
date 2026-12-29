@@ -11,7 +11,7 @@
 
 Windows 10 ou 11 · Un code d'activation est nécessaire · Sans internet une fois installé
 
-[Français](#français) · [العربية](#العربية)
+[sbora.ma](https://sbora.ma) · [Français](#français) · [العربية](#العربية)
 
 </div>
 
@@ -42,8 +42,11 @@ d'écriture arabe et tifinagh, quadrillage, ardoise.
 
 **Interroger la classe.** Créez vos QCM, ou prenez des questions de maths toutes prêtes.
 
-**Chercher un mot.** Dictionnaire français de 10 000 mots, et premier dictionnaire arabe de 100 mots, validés
-par un professeur.
+**Chercher un mot.** Dictionnaires français (10 000 mots) et arabe (plus de 24 000 mots), sans internet. Les
+définitions arabes sont en cours de relecture : signalez-nous les erreurs.
+
+**Lire le Coran.** Le Mushaf en riwayat Warsh, par sourate, hizb ou thomn. Posez une sourate au tableau, quelques
+versets à la fois, et ajoutez vos fichiers audio pour l'écouter.
 
 **Ne rien refaire.** Vos séances sont gardées toutes seules. Préparez des modèles de page, exportez en image ou
 en PDF.
@@ -69,6 +72,8 @@ séances importantes sur une clé USB.
 
 **Pas encore de code ?** Répondez au message WhatsApp qui contenait ce lien, avec votre nom et celui de votre
 école. Un code à votre nom vous sera envoyé.
+
+**Vous avez déjà Sbora ?** Installez la nouvelle version par-dessus l'ancienne.
 
 Une fois installé, Sbora fonctionne sans internet. Vos séances restent sur votre PC.
 
@@ -98,7 +103,9 @@ Une fois installé, Sbora fonctionne sans internet. Vos séances restent sur vot
 
 **اختبار التلاميذ.** أنشئوا أسئلة متعددة الاختيارات، أو استعملوا أسئلة جاهزة في الرياضيات.
 
-**البحث عن كلمة.** قاموس فرنسي من 10000 كلمة، وبداية قاموس عربي من 100 كلمة صادق عليها أستاذ.
+**البحث عن كلمة.** قاموس فرنسي (10000 كلمة) وقاموس عربي (أكثر من 24000 كلمة)، دون إنترنت. التعاريف العربية قيد المراجعة: أخبرونا بالأخطاء.
+
+**قراءة القرآن الكريم.** المصحف برواية ورش، حسب السورة أو الحزب أو الثمن. اعرضوا السورة على السبورة بضع آيات في كل مرة، وأضيفوا ملفاتكم الصوتية للاستماع إليها.
 
 **عدم إعادة العمل.** تُحفظ حصصكم تلقائيا. يمكنكم إعداد نماذج للصفحات، والتصدير على شكل صورة أو PDF.
 
@@ -118,6 +125,8 @@ Une fois installé, Sbora fonctionne sans internet. Vos séances restent sur vot
 **ليس لديكم رمز بعد؟** أجيبوا على رسالة واتساب التي تضمنت هذا الرابط، باسمكم الكامل واسم مدرستكم، وسيُرسل إليكم
 رمز خاص بكم.
 
+**لديكم سبورة من قبل؟** ثبّتوا النسخة الجديدة فوق القديمة.
+
 بعد التثبيت، يعمل البرنامج دون إنترنت، وتبقى حصصكم محفوظة في حاسوبكم.
 
 </div>
@@ -126,4 +135,10 @@ Une fois installé, Sbora fonctionne sans internet. Vos séances restent sur vot
 
 Dictionnaire français adapté du [Wiktionnaire](https://fr.wiktionary.org) et de
 [Lexique 3.83](http://www.lexique.org), licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
+Dictionnaire arabe : définitions de Sbora, et mots adaptés du معجم اللغة العربية المعاصرة (Ahmed Mukhtar Omar),
+[version électronique](http://hdl.handle.net/11372/LRT-1938) de Driss Namly et Karim Bouzoubaa, licence
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.fr) : pas d'utilisation commerciale.
+Texte du Coran : المصحف المحمدي برواية ورش, وزارة الأوقاف والشؤون الإسلامية, repris sans modification
+([almoshaf-almohammadi.ma](https://almoshaf-almohammadi.ma)). Police AALMAGHRIBI :
+[مؤسسة محمد السادس لنشر المصحف الشريف](https://www.al-mushaf.com).
 Polices Noto et Playwrite, licence SIL Open Font License.
