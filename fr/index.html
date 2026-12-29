@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sbora, le tableau interactif pour l’école primaire</title>
+<meta name="description" content="Sbora rend votre tableau blanc interactif : outils de maths, de langues et de sciences, en arabe et en français, sans internet.">
+<meta name="theme-color" content="#1f5fe0">
+<meta property="og:title" content="Sbora, le tableau interactif pour l’école primaire">
+<meta property="og:description" content="Sbora rend votre tableau blanc interactif : outils de maths, de langues et de sciences, en arabe et en français, sans internet.">
+<meta property="og:image" content="https://sbora.ma/media/film-fr.jpg">
+<link rel="canonical" href="https://sbora.ma/fr/">
+<link rel="alternate" hreflang="ar" href="https://sbora.ma/">
+<link rel="alternate" hreflang="fr" href="https://sbora.ma/fr/">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/readex-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script type="module" src="../js/site.mjs"></script>
+</head>
+<body>
+<a class="btn btn-main skip" href="#main">Aller au contenu</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img src="../icon.svg" alt="">Sbora</a>
+<nav><a href="#kit">Le kit</a><a href="#tech">Comment ça marche</a><a href="#tools">Les outils</a><a href="#path">Les étapes</a></nav>
+<a class="lang" href="../" lang="ar" hreflang="ar">العربية</a>
+<a class="btn btn-main" href="#demo">Démonstration</a>
+</div></header>
+<main id="main">
+<section class="hero">
+<canvas aria-hidden="true"></canvas>
+<div class="wrap"><div><h1>Votre tableau blanc devient interactif</h1><p class="lead">Un stylo, une caméra intelligente et un logiciel pensé pour l’école primaire au Maroc. Vous écrivez sur le tableau, tout s’affiche sous votre main.</p>
+<div class="actions"><a class="btn btn-main" href="#demo">Réserver une démonstration</a><a class="btn btn-plain" href="#film">Voir la vidéo</a></div></div><div class="slot"></div></div>
+<div class="dock"><span>Écrivez sur la page</span><button type="button" data-color="#1f5fe0" aria-pressed="true" aria-label="Bleu"><i style="--c:#1f5fe0"></i></button><button type="button" data-color="#e8453c" aria-pressed="false" aria-label="Rouge"><i style="--c:#e8453c"></i></button><button type="button" data-color="#13804a" aria-pressed="false" aria-label="Vert"><i style="--c:#13804a"></i></button><button type="button" data-clear>Effacer</button></div>
+</section>
+<section class="film" id="film"><div class="wrap"><h2>Sbora en une minute et demie</h2>
+<video controls playsinline preload="none" poster="../media/film-fr.jpg" src="../media/film-fr.mp4"></video></div></section>
+<section class="kits" id="kit"><div class="wrap"><h2>Nous complétons ce que votre classe a déjà</h2><div class="offer"><form class="choose"><fieldset><legend>Avez-vous un tableau blanc ?</legend><label><input type="radio" name="board" value="1"><span>Oui</span></label><label><input type="radio" name="board" value="0" checked><span>Non</span></label></fieldset><fieldset><legend>Avez-vous un projecteur ?</legend><label><input type="radio" name="beam" value="1"><span>Oui</span></label><label><input type="radio" name="beam" value="0" checked><span>Non</span></label></fieldset></form><div class="result"><p>Votre formule</p><output class="plan">Kit complet</output><ul class="gear"><li data-item="0"><svg viewBox="0 0 128 128" aria-hidden="true"><path d="M22 98 78 42M34 110l56-56M22 98l-8 20 20-8M78 42l12 12 12-12a8.5 8.5 0 0 0-12-12zM50 70l12 12"/><path class="sun" d="M14 118l-8 8"/></svg><span>Stylo</span><small hidden>déjà en classe</small></li><li data-item="1"><svg viewBox="0 0 128 128" aria-hidden="true"><rect x="22" y="24" width="84" height="62" rx="16"/><circle cx="64" cy="55" r="19"/><circle class="dot" cx="64" cy="55" r="7"/><path d="M64 86v18M38 118l26-14 26 14"/></svg><span>Caméra intelligente</span><small hidden>déjà en classe</small></li><li data-item="2"><svg viewBox="0 0 128 128" aria-hidden="true"><rect x="10" y="20" width="108" height="70" rx="6"/><path d="M38 90l-10 26M90 90l10 26M44 98h40"/><path class="dot-line" d="M30 62c10-22 18-22 22-8s10 14 18-4 16-12 26 4"/></svg><span>Tableau blanc</span><small hidden>déjà en classe</small></li><li data-item="3"><svg viewBox="0 0 128 128" aria-hidden="true"><rect x="10" y="38" width="108" height="58" rx="14"/><circle cx="42" cy="67" r="18"/><circle class="dot" cx="42" cy="67" r="7"/><path d="M78 56v22M90 56v22M102 56v22M28 96v10M100 96v10"/></svg><span>Projecteur</span><small hidden>déjà en classe</small></li></ul></div></div>
+<ul class="plans"><li><h3>Kit seul</h3><p>La classe a le tableau et le projecteur</p></li><li><h3>Kit + tableau blanc</h3><p>La classe a un projecteur</p></li><li><h3>Kit + projecteur</h3><p>La classe a un tableau blanc</p></li><li aria-current=true><h3>Kit complet</h3><p>La classe n’a ni l’un ni l’autre</p></li></ul><p class="lead">Il faut aussi un ordinateur avec Windows 10 ou 11.</p></div></section>
+<section class="tech" id="tech"><div class="wrap">
+<h2>La caméra suit le stylo, le trait apparaît sous votre main</h2><p class="lead">La caméra regarde le tableau de côté, donc de travers. Elle corrige la perspective toute seule. Essayez : écrivez sur le tableau, puis coupez la correction pour voir ce qu’elle fait pour vous.</p>
+<div class="lab"><figure><canvas class="wall" role="img" aria-label="Le tableau, où le professeur écrit"></canvas><figcaption>Le tableau, où le professeur écrit</figcaption></figure>
+<div class="lab-side"><figure><canvas class="eye" role="img" aria-label="Ce que voit la caméra, placée de côté"></canvas><figcaption>Ce que voit la caméra, placée de côté</figcaption></figure>
+<div><button type="button" class="switch" role="switch" aria-checked="false">Correction automatique</button><p class="lab-note" aria-live="polite" data-on="Le trait tombe sous le stylo." data-off="Sans correction, le trait part à côté du stylo." style="min-height:3.4em;margin-top:12px">Sans correction, le trait part à côté du stylo.</p><button type="button" class="btn" data-clear style="background:#22305c;color:#fff">Effacer le tableau</button></div></div></div>
+<ol class="chain"><li><div><h3>Vous projetez</h3><p>L’ordinateur affiche Sbora sur le tableau avec le vidéoprojecteur.</p></div></li><li><div><h3>Vous écrivez avec le stylo</h3><p>Directement sur le tableau, comme avec un feutre.</p></div></li><li><div><h3>La caméra suit votre geste</h3><p>Elle repère la pointe du stylo et transmet sa position à l’ordinateur.</p></div></li><li><div><h3>Le trait apparaît</h3><p>Dans Sbora, et aussi par-dessus vos diaporamas, vos PDF et vos vidéos.</p></div></li></ol>
+</div></section>
+<section class="tools" id="tools"><div class="wrap">
+<h2>Le bon outil, au moment où la classe en a besoin</h2><p class="lead">Ces séquences sont filmées dans Sbora.</p>
+<div class="stage"><div class="tabs" role="tablist" aria-label="Les outils"><button role="tab" id="tab-maths" aria-controls="screen" aria-selected="true" tabindex="0" data-src="../media/fr-maths" data-text="Règle, compas, horloge et fractions se manipulent directement au tableau.">Mathématiques</button><button role="tab" id="tab-letters" aria-controls="screen" aria-selected="false" tabindex="-1" data-src="../media/fr-letters" data-text="Des lettres à repasser en arabe, en français et en tifinagh, avec le sens du tracé.">Écriture</button><button role="tab" id="tab-dict" aria-controls="screen" aria-selected="false" tabindex="-1" data-src="../media/fr-dict" data-text="Un mot, sa définition et un exemple, en arabe ou en français, sans internet.">Dictionnaire</button><button role="tab" id="tab-circuit" aria-controls="screen" aria-selected="false" tabindex="-1" data-src="../media/fr-circuit" data-text="Fermez l’interrupteur : l’ampoule s’allume devant toute la classe.">Sciences</button><button role="tab" id="tab-map" aria-controls="screen" aria-selected="false" tabindex="-1" data-src="../media/fr-map" data-text="Les régions du Maroc, à colorier et à nommer ensemble.">Géographie</button><button role="tab" id="tab-quiz" aria-controls="screen" aria-selected="false" tabindex="-1" data-src="../media/fr-quiz" data-text="Posez la question, laissez la classe répondre, puis dévoilez la bonne réponse.">Quiz</button><button role="tab" id="tab-timer" aria-controls="screen" aria-selected="false" tabindex="-1" data-src="../media/fr-timer" data-text="Le temps qui reste, visible depuis le dernier rang.">Minuteur</button><button role="tab" id="tab-picker" aria-controls="screen" aria-selected="false" tabindex="-1" data-src="../media/fr-picker" data-text="Un prénom au hasard, et chacun peut être le prochain.">Tirage au sort</button></div>
+<div class="screen" id="screen" role="tabpanel"><video muted playsinline preload="metadata" poster="../media/fr-maths.jpg" src="../media/fr-maths.mp4" aria-label="Mathématiques"></video><p>Règle, compas, horloge et fractions se manipulent directement au tableau.</p></div></div>
+</div></section>
+<section class="craft"><div class="wrap">
+<div class="scripts"><div><h2>Trois écritures, traitées avec le même soin</h2><p class="lead">L’arabe s’écrit de droite à gauche, le français en cursive scolaire, l’amazigh en tifinagh. L’interface change de sens avec la langue, boutons et panneaux compris.</p></div><div class="glyphs" aria-hidden="true"><span>ب</span><span>a</span><span>ⵣ</span></div></div>
+<dl class="facts"><div><dt>Internet peut couper</dt><dd>Les outils, les dictionnaires et les séances sont sur l’ordinateur. Une fois installé, Sbora n’a pas besoin de connexion.</dd></div><div><dt>Le courant aussi</dt><dd>La séance s’enregistre toute seule toutes les dix secondes et revient au redémarrage.</dd></div><div><dt>Par-dessus vos documents</dt><dd>Écrivez sur un diaporama, un PDF ou une vidéo sans quitter votre document.</dd></div><div><dt>Une encre toujours nette</dt><dd>Chaque trait est une forme calculée, pas une image : il reste précis quand on agrandit.</dd></div><div><dt>Les données restent dans la classe</dt><dd>Pas de compte, pas de publicité. Les prénoms et les séances ne quittent pas l’ordinateur.</dd></div><div><dt>Avec le matériel présent</dt><dd>Stylo Sbora, souris, écran tactile ou tablette graphique : Sbora accepte les quatre.</dd></div></dl>
+</div></section>
+<section class="path" id="path"><div class="wrap"><h2>De la première démonstration à la première leçon</h2><ol class="chain"><li><div><h3>Vous voyez une démonstration</h3><p>En ligne ou dans votre école, sur une vraie leçon.</p></div></li><li><div><h3>Vous choisissez votre kit</h3><p>Nous fournissons ce qui manque : le tableau blanc, le projecteur ou les deux.</p></div></li><li><div><h3>Nos experts installent et règlent</h3><p>Ils placent la caméra et vérifient avec vous que le trait tombe juste.</p></div></li><li><div><h3>Vos professeurs sont formés</h3><p>Une session de prise en main, à partir de leurs propres leçons.</p></div></li></ol></div></section>
+<section class="demo" id="demo"><div class="wrap"><div><h2>Voyez Sbora en action avant de décider</h2><p class="lead">Un expert vous montre Sbora sur une vraie leçon et répond à vos questions. Choisissez ce qui vous arrange, nous confirmons l’horaire avec vous.</p></div>
+<form class="book" action="mailto:contact@sbora.ma" data-subject="Démonstration de Sbora" data-body="Bonjour,
+
+Je souhaite une démonstration de Sbora.
+
+Formule : {kit}
+Où : {mode}
+Jour : {day}
+Moment : {slot}
+
+Nom :
+École :
+Ville :
+Téléphone :
+" data-any="à convenir" lang="fr">
+<fieldset><legend>Où ?</legend><label><input type="radio" name="mode" value="En ligne, en visio" checked><span>En ligne, en visio</span></label><label><input type="radio" name="mode" value="Dans notre école"><span>Dans votre école</span></label></fieldset>
+<label class="day"><span>Quel jour ?</span><input type="date" name="day"></label>
+<fieldset><legend>À quel moment ?</legend><label><input type="radio" name="slot" value="Matin" checked><span>Matin</span></label><label><input type="radio" name="slot" value="Après-midi"><span>Après-midi</span></label><label><input type="radio" name="slot" value="Fin de journée"><span>Fin de journée</span></label></fieldset>
+<button class="btn btn-main" type="submit">Demander ce rendez-vous</button><p>Votre messagerie s’ouvre avec la demande déjà écrite.</p>
+</form></div></section>
+<section class="start" id="start"><div class="wrap">
+<div><h2>Essayez déjà le logiciel</h2><p class="lead">Pas besoin d’attendre le kit : Sbora fonctionne aussi avec une souris ou un écran tactile. Téléchargez-le, puis demandez votre code. Sbora ne le demande qu’une fois.</p>
+<div class="actions"><a class="btn btn-main" href="https://github.com/aboushaheed/sbora-telechargement/releases/latest/download/Sbora-installation.exe">Télécharger pour Windows</a><a class="btn btn-plain" href="mailto:contact@sbora.ma?subject=Essai%20de%20Sbora&amp;body=Bonjour%2C%0D%0A%0D%0AJe%20souhaite%20essayer%20Sbora.%0D%0A%0D%0ANom%20%3A%0D%0A%C3%89cole%20%3A%0D%0AVille%20%3A%0D%0A">Demander un code d’essai</a></div>
+<p class="mail">Ou écrivez à <a href="mailto:contact@sbora.ma?subject=Essai%20de%20Sbora&amp;body=Bonjour%2C%0D%0A%0D%0AJe%20souhaite%20essayer%20Sbora.%0D%0A%0D%0ANom%20%3A%0D%0A%C3%89cole%20%3A%0D%0AVille%20%3A%0D%0A"><bdi>contact@sbora.ma</bdi></a></p></div>
+<ol class="steps"><li><div><h3>Ouvrez le fichier téléchargé</h3><p>Il faut un PC avec Windows 10 ou 11.</p></div></li><li><div><h3>Passez l’avertissement de Windows</h3><p>Touchez « Informations complémentaires », puis « Exécuter quand même ». Sbora n’a pas encore de signature numérique.</p></div></li><li><div><h3>Collez votre code</h3><p>Copiez tout le message reçu, collez-le avec Ctrl + V, puis touchez « Activer ».</p></div></li></ol>
+</div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="./"><img src="../icon.svg" alt="">Sbora</a><p>Dictionnaire français adapté du <a href="https://fr.wiktionary.org">Wiktionnaire</a> et de <a href="http://www.lexique.org">Lexique 3.83</a>, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>. Polices Readex Pro, Noto et Playwrite, licence SIL OFL. Encre : perfect-freehand, licence MIT.</p></div></footer>
+</body>
+</html>
